@@ -1,0 +1,179 @@
+.multiplayer-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8b400 0%, #00b894 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popup-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 40px;
+  box-shadow: 0 8px 32px rgba(30,60,120,0.25);
+  text-align: center;
+}
+
+.popup-box h2 {
+  margin-bottom: 24px;
+  color: #0984e3;
+}
+
+.popup-box button {
+  margin: 8px 12px;
+  padding: 12px 32px;
+  font-size: 20px;
+  border-radius: 8px;
+  border: none;
+  background: #00b894;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.popup-box button:hover {
+  background: #0984e3;
+}
+
+.players-container {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  align-items: stretch;
+  margin-top: 40px;
+}
+
+.player-section {
+  flex: 1;
+  min-width: 220px;
+  max-width: 320px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  padding: 24px 16px;
+  text-align: center;
+  color: #222;
+}
+
+.player-section h2 {
+  margin-bottom: 16px;
+}
+
+.player-input {
+  width: 80%;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.player-submit {
+  padding: 8px 24px;
+  border-radius: 6px;
+  border: none;
+  background: #00b894;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.player-submit:hover {
+  background: #0984e3;
+}
+
+.game-container {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 8px 32px rgba(30,60,120,0.25);
+  max-width: 600px;
+  width: 100%;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.game-header h2 {
+  color: #0984e3;
+  margin: 0;
+}
+
+.reset-btn {
+  padding: 8px 16px;
+  background: #d63031;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.game-info {
+  margin-bottom: 24px;
+}
+
+.message {
+  font-size: 18px;
+  font-weight: bold;
+  color: #00b894;
+  margin-bottom: 8px;
+}
+
+.error {
+  color: #d63031;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.input-section {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.game-input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.game-input:focus {
+  outline: none;
+  border-color: #00b894;
+}
+
+.submit-btn {
+  padding: 12px 24px;
+  background: #00b894;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.submit-btn:hover {
+  background: #0984e3;
+}

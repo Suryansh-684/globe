@@ -1,0 +1,14 @@
+{
+  "name": "atlas-website",
+  "version": "1.0.0",
+  "dependencies": {
+    "react-globe.gl": "^2.27.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "kill-port": "^2.0.1"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm start --prefix frontend\" \"node backend/app.js\""
+  }
+}
